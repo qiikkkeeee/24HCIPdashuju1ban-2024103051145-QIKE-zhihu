@@ -6,4 +6,5 @@ __pycache__/
 *.log
 .idea/
 .vscode/
+_wheels/
 .DS_Store
